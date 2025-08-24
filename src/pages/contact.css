@@ -1,0 +1,247 @@
+/* Contact Section Styles */
+.contact {
+    min-height: 100vh;
+    background: url("../assets/images/park/deer.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    z-index: 1;
+}
+
+/* Add a dark overlay to enhance text visibility */
+.contact::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Dark overlay */
+    z-index: -1;
+}
+
+/* Form Container */
+.contact form {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+    width: 100%;
+    max-width: 500px;
+    color: #fff;
+    position: relative;
+    animation: floatIn 1s ease forwards;
+    opacity: 0;
+}
+
+@keyframes floatIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    background: linear-gradient(90deg, #00fff0, #00bcd4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Input Styles */
+.input-box {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.field {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 0 2px transparent;
+}
+
+.field::placeholder {
+    color: #ccc;
+}
+
+.field:focus {
+    box-shadow: 0 0 8px 2px #00fff0;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Textarea */
+.mess {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Submit Button */
+form button {
+    width: 100%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00bcd4, #009688);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 255, 255, 0.3);
+}
+
+form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 255, 255, 0.5);
+}
+
+
+/* text css */
+
+.basic-text {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.8;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.basic-text:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Gradient text effect for the title */
+.basic-text h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 4px solid #ff6b6b;
+    padding-bottom: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ff6b6b, #6b6bff, #6bff95);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 5px rgba(255, 107, 107, 0.6);
+    animation: glow 3s infinite alternate;
+}
+
+/* Gradient for subheadings */
+.basic-text h3 {
+    font-size: 22px;
+    margin-top: 25px;
+    font-weight: 600;
+    position: relative;
+    padding-left: 25px;
+    background: linear-gradient(90deg, #ff8c42, #ff3e8a, #6b6bff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Fix for gradient icon visibility */
+.basic-text h3::before {
+    content: "★";
+    font-size: 18px;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: #ff3e8a; /* Ensuring proper visibility */
+}
+
+/* Gradient effect for paragraphs */
+.basic-text p {
+    font-size: 17px;
+    margin-bottom: 18px;
+    text-align: justify;
+    letter-spacing: 0.5px;
+    background: linear-gradient(90deg, #3a1c71, #d76d77, #ffaf7b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Smooth hover effect for paragraphs */
+.basic-text p:hover {
+    transform: scale(1.02);
+}
+
+/* Gradient animation */
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px rgba(255, 107, 107, 0.8);
+    }
+    100% {
+        text-shadow: 0 0 15px rgba(107, 107, 255, 0.8);
+    }
+}
+
+/* Gradient text for links */
+.basic-text p a {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect for links */
+.basic-text p a:hover {
+    background: linear-gradient(90deg, #ff4b2b, #ff416c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: underline;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .basic-text {
+        padding: 20px;
+        max-width: 90%;
+    }
+
+    .basic-text h1 {
+        font-size: 26px;
+    }
+
+    .basic-text h3 {
+        font-size: 20px;
+    }
+
+    .basic-text p {
+        font-size: 15px;
+    }
+}

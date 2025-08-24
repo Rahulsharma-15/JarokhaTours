@@ -1,0 +1,123 @@
+.popular {
+    padding: 50px 0;
+}
+
+.popular .card {
+    padding: 5px;
+    border: none;
+    transition: transform 0.5s ease;
+    overflow: hidden;
+    height: 100%; /* ensures it fills the container */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* evenly distribute content */
+    min-height: 400px; /* adjust as needed */
+}
+
+
+.popular .card:hover {
+    transform: translateY(-10px);
+    transition: transform 0.2s ease-in;
+}
+
+.popular .card:hover .card-title {
+    color: var(--primaryClr);
+}
+
+.popular .card img {
+    transition: transform 0.5s ease;
+}
+
+.popular .card:hover img {
+    transform: scale(1.1);
+}
+
+.popular .card .card-body .badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-right: 8px;
+    font-size: var(--bodyText);
+}
+
+.cat {
+    background-color: #ffebf5 !important;
+    color: #cf3881 !important;
+    text-align: center;
+    width: 190px;
+    height: 20px;
+    margin-top: 10px;
+}
+
+.popular .card .card-body .card-title {
+    font-size: var(--bodyText);
+    font-weight: bold;
+    transition: color 0.5s ease;
+    margin-bottom: 10px;
+}
+
+.popular .card .card-body .card-text {
+    font-size: 20px;
+     font-weight: bold;
+    padding: 10px 0;
+    line-height: 1.3em;
+    color: #4f5e71;
+    margin-right: 50px;
+    position: relative;
+}
+
+.popular .card .card-body .card-text i {
+    position: absolute;
+    top: 15px;
+    left: 0; /* added for better icon positioning */
+}
+
+.popular .card .card-body .text {
+    margin: 0 20px 0 13px;
+    display: block;
+    font-size: 13px;
+}
+
+.popular .card .card-body .review {
+    margin-bottom: 12px;
+}
+
+.popular .card .card-body .review i {
+    color: var(--primaryClr);
+}
+
+.popular .card .card-footer p {
+    font-size: var(--bodyText);
+    color: #4f5e71;
+    background: none;
+    margin: 0; /* optional reset */
+}
+
+.popular .card .card-footer p strong {
+    font-size: var(--bodyText);
+    color: black;
+    font-weight: bold;
+}
+ 
+
+/* changes */
+/* Default (Large screens >= 992px) — 4 per row */
+.popular-col {
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+
+/* Tablet (768px to 991.98px) — 1 per row */
+@media (max-width: 991.98px) and (min-width: 768px) {
+  .popular-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* Small and Extra Small (<768px) — 1 per row */
+@media (max-width: 767.98px) {
+  .popular-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}

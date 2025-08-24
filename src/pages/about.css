@@ -1,0 +1,91 @@
+.aboutImage img {
+    height: 600px;
+    width: 90%;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+
+.aboutPage {
+    background-color: whitesmoke;
+    height: auto;
+    padding: 20px;
+}
+
+.aboutText h1 {
+    font-size: 22px;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: capitalize;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.aboutText p {
+    font-size: 14px;
+    margin: 10px auto;
+    font-family: var(--fontFamily);
+    font-weight: bold;
+    line-height: 1.5;
+    max-width: 90%;
+    text-align: justify;
+}
+
+.subheadings h2 {
+    font-size: 22px;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: capitalize;
+    text-align: center;
+    color: rgb(206, 139, 114);
+    margin-top: 20px;
+}
+
+.miniheading h3 {
+    font-size: 16px;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: capitalize;
+    text-align: center;
+    color: rgb(163, 96, 225);
+    margin-top: 20px;
+}
+
+.miniheading p {
+    font-size: 14px;
+    margin: 10px auto;
+    font-family: var(--fontFamily);
+    font-weight: bold;
+    line-height: 1.5;
+    max-width: 90%;
+    text-align: justify;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .aboutText h1, .subheadings h2, .miniheading h3 {
+        font-size: 20px;
+    }
+    
+    .aboutText p, .miniheading p {
+        font-size: 13px;
+    }
+
+    .aboutImage img {
+        width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+    .aboutText h1, .subheadings h2, .miniheading h3 {
+        font-size: 18px;
+    }
+    
+    .aboutText p, .miniheading p {
+        font-size: 12px;
+    }
+
+    .aboutImage img {
+        width: 100%;
+    }
+}

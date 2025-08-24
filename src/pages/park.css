@@ -1,0 +1,1052 @@
+.visit-park {
+    padding: 40px 20px;
+    background-color: #f8f9fa;
+}
+
+/* Header Section */
+.park-hed {
+    background-color: whitesmoke;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.park-hed h1 {
+    font-size: 2rem;
+    color: rgb(61, 127, 249);
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+.park-hed h3 {
+    font-size: 1.5rem;
+    color: rgb(157, 15, 84);
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+.park-hed p {
+    font-size: 1rem;
+    color: rgb(157, 15, 84);
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: capitalize;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Park Details */
+.park-details {
+    margin-top: 40px;
+}
+
+.rajaji {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 1200px;
+    margin: auto;
+}
+
+.head1 {
+    font-size: 2rem;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: uppercase;
+    color: rgb(61, 127, 249);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Content Section */
+.contant {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Text Content */
+.parkdis {
+    flex: 1;
+    max-width: 600px;
+}
+
+.parkdis p {
+    font-size: 1rem;
+    line-height: 1.6;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.parkdis h3 {
+    font-size: 1.3rem;
+    color: rgb(61, 127, 249);
+    margin-top: 15px;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+}
+
+/* Source Styling */
+#source {
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: rgb(61, 127, 249);
+}
+
+/* Image Section */
+.deer img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .park-hed h1 {
+        font-size: 1.8rem;
+    }
+
+    .park-hed h3 {
+        font-size: 1.3rem;
+    }
+
+    .head1 {
+        font-size: 1.8rem;
+    }
+
+    .contant {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .park-hed {
+        padding: 20px;
+    }
+
+    .park-hed h1 {
+        font-size: 1.5rem;
+    }
+
+    .park-hed h3 {
+        font-size: 1.2rem;
+    }
+
+    .park-hed p {
+        font-size: 0.9rem;
+    }
+
+    .head1 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .park-hed {
+        padding: 15px;
+    }
+
+    .park-hed h1 {
+        font-size: 1.3rem;
+    }
+
+    .park-hed h3 {
+        font-size: 1rem;
+    }
+
+    .park-hed p {
+        font-size: 0.8rem;
+    }
+
+    .head1 {
+        font-size: 1.3rem;
+    }
+}
+/* Corbett Section */
+.featurette {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 40px auto;
+    max-width: 1200px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Text Content */
+.col-md-7 {
+    flex: 1;
+    max-width: 600px;
+    text-align: left;
+}
+
+.featurette-heading {
+    font-size: 2rem;
+    color: rgb(61, 127, 249);
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.parkdis p {
+    font-size: 1rem;
+    line-height: 1.6;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.parkdis h3 {
+    font-size: 1.3rem;
+    color: rgb(61, 127, 249);
+    margin-top: 15px;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+}
+
+/* Source Styling */
+#source {
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: rgb(61, 127, 249);
+}
+
+/* Image Section */
+.elephant {
+    flex: 1;
+    max-width: 500px;
+}
+
+.elephant img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .featurette-heading {
+        font-size: 1.8rem;
+    }
+
+    .col-md-7 {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .parkdis h3 {
+        font-size: 1.2rem;
+    }
+
+    .elephant {
+        text-align: center;
+    }
+
+    .elephant img {
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .featurette {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .featurette-heading {
+        font-size: 1.5rem;
+    }
+
+    .parkdis p {
+        font-size: 0.9rem;
+    }
+
+    .elephant img {
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    .featurette {
+        padding: 15px;
+    }
+
+    .featurette-heading {
+        font-size: 1.3rem;
+    }
+
+    .parkdis p {
+        font-size: 0.8rem;
+    }
+
+    .elephant img {
+        max-width: 300px;
+    }
+}
+/* Dudhwa Section */
+/* Dudhwa Section */
+.featurette {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1400px;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading Styling */
+.head1 {
+    font-size: 2.8rem;
+    color: #2F4F4F;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Paragraph and Text Styling */
+.parkdis p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #333;
+    text-align: justify;
+}
+
+.parkdis h3 {
+    font-size: 1.6rem;
+    color: #2F4F4F;
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+/* Source Styling */
+#source {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #2F4F4F;
+}
+
+/* Image Section */
+.forest {
+    flex: 1;
+    max-width: 700px;
+    text-align: center;
+}
+
+.forest img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .head1 {
+        font-size: 2.5rem;
+    }
+
+    .parkdis h3 {
+        font-size: 1.4rem;
+    }
+
+    .forest img {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 992px) {
+    .featurette {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .head1 {
+        font-size: 2.2rem;
+    }
+
+    .parkdis p {
+        font-size: 1.1rem;
+    }
+
+    .forest img {
+        max-width: 550px;
+    }
+}
+
+@media (max-width: 768px) {
+    .featurette {
+        padding: 20px;
+    }
+
+    .head1 {
+        font-size: 2rem;
+    }
+
+    .parkdis p {
+        font-size: 1rem;
+    }
+
+    .forest img {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 576px) {
+    .featurette {
+        padding: 15px;
+    }
+
+    .head1 {
+        font-size: 1.8rem;
+    }
+
+    .parkdis p {
+        font-size: 0.9rem;
+    }
+
+    .forest img {
+        max-width: 400px;
+    }
+}
+
+/* Bardia Section */
+.featurette {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1400px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Text Content */
+.featurette-heading {
+    font-size: 2.5rem;
+    color: rgb(61, 127, 249);
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.parkdis p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-family: var(--fontFamily1);
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #333;
+}
+
+.parkdis h3 {
+    font-size: 1.5rem;
+    color: rgb(61, 127, 249);
+    margin-top: 20px;
+    font-family: var(--fontFamily1);
+    font-weight: bold;
+}
+
+/* Source Styling */
+#source {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: rgb(61, 127, 249);
+}
+
+/* Image Section */
+.sparrow {
+    flex: 1;
+    max-width: 700px;
+    text-align: center;
+}
+
+.sparrow img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .featurette-heading {
+        font-size: 2.2rem;
+    }
+
+    .parkdis h3 {
+        font-size: 1.4rem;
+    }
+
+    .sparrow img {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 992px) {
+    .featurette {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .featurette-heading {
+        font-size: 2rem;
+    }
+
+    .parkdis p {
+        font-size: 1.1rem;
+    }
+
+    .sparrow img {
+        max-width: 550px;
+    }
+}
+
+@media (max-width: 768px) {
+    .featurette {
+        padding: 20px;
+    }
+
+    .featurette-heading {
+        font-size: 1.8rem;
+    }
+
+    .parkdis p {
+        font-size: 1rem;
+    }
+
+    .sparrow img {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 576px) {
+    .featurette {
+        padding: 15px;
+    }
+
+    .featurette-heading {
+        font-size: 1.6rem;
+    }
+
+    .parkdis p {
+        font-size: 0.9rem;
+    }
+
+    .sparrow img {
+        max-width: 400px;
+    }
+}
+/* Royal Chitwan Section */
+.featurette {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1400px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Text Content */
+.head1 {
+    font-size: 2.5rem;
+    color: #2C5F2D;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.parkdis p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #333;
+    text-align: justify;
+}
+
+.parkdis h3 {
+    font-size: 1.5rem;
+    color: #2C5F2D;
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+/* Source Styling */
+#source {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #2C5F2D;
+}
+
+/* Image Section */
+.hipo {
+    flex: 1;
+    max-width: 700px;
+    text-align: center;
+}
+
+.hipo img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .head1 {
+        font-size: 2.2rem;
+    }
+
+    .parkdis h3 {
+        font-size: 1.4rem;
+    }
+
+    .hipo img {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 992px) {
+    .featurette {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .head1 {
+        font-size: 2rem;
+    }
+
+    .parkdis p {
+        font-size: 1.1rem;
+    }
+
+    .hipo img {
+        max-width: 550px;
+    }
+}
+
+@media (max-width: 768px) {
+    .featurette {
+        padding: 20px;
+    }
+
+    .head1 {
+        font-size: 1.8rem;
+    }
+
+    .parkdis p {
+        font-size: 1rem;
+    }
+
+    .hipo img {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 576px) {
+    .featurette {
+        padding: 15px;
+    }
+
+    .head1 {
+        font-size: 1.6rem;
+    }
+
+    .parkdis p {
+        font-size: 0.9rem;
+    }
+
+    .hipo img {
+        max-width: 400px;
+    }
+}
+/* Kaziranga Section */
+.featurette {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1400px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading Styling */
+.featurette-heading {
+    font-size: 2.8rem;
+    color: #1B4F72;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Paragraph and Text Styling */
+.parkdis p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #333;
+    text-align: justify;
+}
+
+.parkdis h3 {
+    font-size: 1.6rem;
+    color: #1B4F72;
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+/* Source Styling */
+#source {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #1B4F72;
+}
+
+/* Image Section */
+.bulls {
+    flex: 1;
+    max-width: 700px;
+    text-align: center;
+}
+
+.bulls img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .featurette-heading {
+        font-size: 2.5rem;
+    }
+
+    .parkdis h3 {
+        font-size: 1.4rem;
+    }
+
+    .bulls img {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 992px) {
+    .featurette {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .featurette-heading {
+        font-size: 2.2rem;
+    }
+
+    .parkdis p {
+        font-size: 1.1rem;
+    }
+
+    .bulls img {
+        max-width: 550px;
+    }
+}
+
+@media (max-width: 768px) {
+    .featurette {
+        padding: 20px;
+    }
+
+    .featurette-heading {
+        font-size: 2rem;
+    }
+
+    .parkdis p {
+        font-size: 1rem;
+    }
+
+    .bulls img {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 576px) {
+    .featurette {
+        padding: 15px;
+    }
+
+    .featurette-heading {
+        font-size: 1.8rem;
+    }
+
+    .parkdis p {
+        font-size: 0.9rem;
+    }
+
+    .bulls img {
+        max-width: 400px;
+    }
+}
+/* Sariska Section */
+.featurette {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1400px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading Styling */
+.head1 {
+    font-size: 2.8rem;
+    color: #8B0000;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Paragraph and Text Styling */
+.parkdis p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #333;
+    text-align: justify;
+}
+
+.parkdis h3 {
+    font-size: 1.6rem;
+    color: #8B0000;
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+/* Source Styling */
+#source {
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #8B0000;
+}
+
+/* Image Section */
+.tiger {
+    flex: 1;
+    max-width: 700px;
+    text-align: center;
+}
+
+.tiger img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .head1 {
+        font-size: 2.5rem;
+    }
+
+    .parkdis h3 {
+        font-size: 1.4rem;
+    }
+
+    .tiger img {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 992px) {
+    .featurette {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .head1 {
+        font-size: 2.2rem;
+    }
+
+    .parkdis p {
+        font-size: 1.1rem;
+    }
+
+    .tiger img {
+        max-width: 550px;
+    }
+}
+
+@media (max-width: 768px) {
+    .featurette {
+        padding: 20px;
+    }
+
+    .head1 {
+        font-size: 2rem;
+    }
+
+    .parkdis p {
+        font-size: 1rem;
+    }
+
+    .tiger img {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 576px) {
+    .featurette {
+        padding: 15px;
+    }
+
+    .head1 {
+        font-size: 1.8rem;
+    }
+
+    .parkdis p {
+        font-size: 0.9rem;
+    }
+
+    .tiger img {
+        max-width: 400px;
+    }
+}
+
+.featurette {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 3rem 0;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .featurette-heading {
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+  }
+  
+  .parkdis {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #333;
+  }
+  
+  .parkdis h3 {
+    font-size: 1.25rem;
+    margin-top: 1.5rem;
+    color: #1a5276;
+  }
+  
+  #source {
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 1rem;
+    color: #2e86c1;
+  }
+  
+  .bird img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Responsive tweaks */
+  @media (max-width: 768px) {
+    .featurette {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .featurette-heading {
+      font-size: 1.5rem;
+    }
+  
+    .parkdis {
+      padding: 0 1rem;
+    }
+  
+    .bird {
+      margin-top: 2rem;
+    }
+  }
+
+  

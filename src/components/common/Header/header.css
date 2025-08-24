@@ -1,0 +1,198 @@
+/* =============================
+   Sticky Header with Animation
+============================= */
+.is-sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  animation: smoothScroll 0.5s ease-in-out forwards;
+  background: var(--white);
+  height: 60px;
+  z-index: 999;
+  box-shadow: var(--bs-box-shadow-sm) !important;
+}
+
+@keyframes smoothScroll {
+  0% {
+    transform: translateY(-40px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.is-sticky .navbar .navbar-brand a,
+.is-sticky .navbar .offcanvas-body a {
+  color: var(--black) !important;
+}
+
+.is-sticky .toggle_btn {
+  color: var(--primaryClr) !important;
+}
+
+/* =============================
+   Header Base
+============================= */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  padding: 10px 0;
+  width: 100%;
+  background-color: rgb(64, 47, 35);
+}
+
+.header-section {
+  height: auto;
+  margin-top: 0;
+}
+
+/* =============================
+   Branding / Logo
+============================= */
+header .navbar .navbar-brand a {
+  font-size: 2rem;
+  color: white;
+  font-family: var(--fontFamily1);
+  font-weight: bold;
+  text-transform: capitalize;
+  text-decoration: none;
+}
+
+/* =============================
+   Navigation Links
+============================= */
+header .navbar .offcanvas-body a {
+  font-size: 0.9rem;
+  color: white !important;
+  font-family: var(--fontFamily);
+  font-weight: bold;
+  text-transform: uppercase;
+  line-height: 1.6;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+header .navbar .offcanvas-body a:hover {
+  color: var(--primaryClr) !important;
+}
+
+header .navbar .offcanvas-body .dropdown-menu {
+  min-width: 12rem;
+  background-color: white;
+  border-radius: 5px;
+  padding: 0.5rem 0;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+header .navbar .offcanvas-body .dropdown-menu .dropdown-item {
+  color: var(--black) !important;
+  padding: 10px 15px;
+  font-size: 0.9rem;
+}
+
+/* =============================
+   Toggle (Hamburger) Button
+============================= */
+.toggle_btn {
+  font-size: 1.2rem;
+  color: var(--white);
+  border: 2px solid var(--white);
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.is-sticky .toggle_btn {
+  border-color: var(--primaryClr);
+}
+
+/* =============================
+   Responsive Styles
+============================= */
+
+/* Mobile First - up to 767px */
+@media (max-width: 767px) {
+  .header-section {
+    padding: 0;
+  }
+
+  .navbar-brand a {
+    font-size: 1.6rem;
+  }
+
+  .offcanvas-header {
+    border-bottom: 1px solid #e1e1e1;
+    padding: 1rem;
+  }
+
+  .offcanvas-header .logo {
+    font-size: 24px;
+    font-family: var(--fontFamily1);
+    color: var(--black);
+    font-weight: bold;
+  }
+
+  .offcanvas-body .nav-link,
+  .offcanvas-body .dropdown-item {
+    font-size: 1rem;
+    padding: 12px 0;
+    color: var(--black);
+    border-bottom: 1px solid #f1f1f1;
+  }
+
+  .primaryBtn {
+    width: 100%;
+    margin-top: 1rem;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .toggle_btn {
+    font-size: 1.4rem;
+    padding: 8px 12px;
+  }
+}
+
+/* Tablets - 768px to 1024px */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .navbar-brand a {
+    font-size: 1.8rem;
+  }
+
+  .navbar .offcanvas-body a {
+    font-size: 0.95rem;
+    margin-right: 10px;
+  }
+
+  .toggle_btn {
+    font-size: 1.2rem;
+  }
+}
+
+/* Laptops - 1025px to 1440px */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .navbar-brand a {
+    font-size: 2rem;
+  }
+
+  .navbar .offcanvas-body a {
+    font-size: 1rem;
+  }
+}
+
+/* Ultra-Wide Screens - 1441px and above */
+@media (min-width: 1441px) {
+  .navbar-brand a {
+    font-size: 2.2rem;
+  }
+
+  .navbar .offcanvas-body a {
+    font-size: 1.05rem;
+  }
+
+  .toggle_btn {
+    font-size: 1.4rem;
+  }
+}
